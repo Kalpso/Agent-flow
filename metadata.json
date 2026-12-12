@@ -1,0 +1,6 @@
+{
+  "name": "AGENTFLOW",
+  "description": "Enterprise customer onboarding platform digitizing manual USSD registrations with multi-tier RBAC, deterministic demo simulation, audit logging, and provider adapters.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
